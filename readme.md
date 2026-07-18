@@ -48,4 +48,4 @@ O site exibe regras de negócio atrativas para os clientes da agência:
 
 1. Clone este repositório para a sua máquina local:
    ```bash
-   git clone [https://github.com/seu-usuario/jornada-viagens.git](https://github.com/seu-usuario/jornada-viagens.git)
+   git clone [https://github.com/seu-usuario/jornada-viagens.git](https://github.com/byraifran/jornada-viagens.git)
